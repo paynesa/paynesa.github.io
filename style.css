@@ -13,6 +13,9 @@
 .a:hover{
     color: #f8d752;
 }
+.banner-link:hover{
+    color: #4ca78a;
+}
 
 
 .h3{
@@ -20,8 +23,27 @@
     font-size: 1.5em;
     color: #4ca78a;
     text-align: center;
-    margin-bottom: 2vh;
+    margin-bottom: 3vh;
 }
+
+.banner{
+    align-self: center;
+    margin: 0.25vh 0 0.75vh;
+    padding: 0.45em 0.9em;
+    border: 2px solid #7554b3;
+    border-radius: 6px;
+    background-color: #f8d752;
+    color: #7554b3;
+    font-family: Arial, sans-serif;
+    font-size: 1.15em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.banner-normal{
+    font-weight: normal;
+}
+
 .h5{
     font-family: Arial;
     font-size: 1.3em;
